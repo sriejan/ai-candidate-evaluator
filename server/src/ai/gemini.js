@@ -1,7 +1,7 @@
 import { GoogleGenerativeAI } from "@google/generative-ai";
 
 // Hardcoded API key from Python script
-const GEMINI_API_KEY = "AIzaSyDY6RBFV28bQ42Mo3uiUw2YoUYyCkFbYCM";
+const GEMINI_API_KEY = process.env.GEMINI_API_KEY;
 
 const MODEL = "gemini-1.5-flash"; // fast + good for JSON outputs
 

@@ -28,12 +28,12 @@ logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger(__name__)
 
 # --- Gemini API Setup (for all text generation) ---
-GEMINI_API_KEY = "AIzaSyDY6RBFV28bQ42Mo3uiUw2YoUYyCkFbYCM"
+GEMINI_API_KEY = os.getenv('GEMINI_API_KEY')
 MODEL_NAME ="Gemini 2.5 Flash"  # Replace with your actual Gemini model name
 client = genai.Client(api_key=GEMINI_API_KEY)
 
 # --- AssemblyAI Setup (for transcription) ---
-aai.settings.api_key = "df81d6de9fea4b87827b0a7fcf5a505a"
+aai.settings.api_key = os.getenv('ASSEMBLYAI_API_KEY')
 
 # Cache for API responses
 if 'api_cache' not in st.session_state:

@@ -1,8 +1,8 @@
 import fs from 'fs';
 import axios from 'axios';
 
-// Hardcoded API key from Python script
-const ASSEMBLYAI_API_KEY = 'df81d6de9fea4b87827b0a7fcf5a505a';
+// Hardcoded API key (replace with your real key)
+const ASSEMBLYAI_API_KEY = process.env.ASSEMBLYAI_API_KEY;
 
 const AAI = axios.create({
   baseURL: 'https://api.assemblyai.com/v2',
@@ -48,3 +48,4 @@ export async function waitForTranscript(id, opts = {}) {
     await new Promise(r => setTimeout(r, pollMs));
   }
 }
+
