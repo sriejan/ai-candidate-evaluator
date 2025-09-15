@@ -1,0 +1,75 @@
+SARAH JOHNSON
+Senior Software Engineer
+
+CONTACT INFORMATION
+Email: sarah.johnson@email.com
+Phone: (555) 123-4567
+LinkedIn: linkedin.com/in/sarahjohnson
+Location: San Francisco, CA
+
+PROFESSIONAL SUMMARY
+Experienced Full-Stack Developer with 6+ years of expertise in modern web technologies, cloud architecture, and team leadership. Proven track record of delivering scalable applications and mentoring junior developers. Passionate about clean code, agile methodologies, and continuous learning.
+
+TECHNICAL SKILLS
+Programming Languages: JavaScript, TypeScript, Python, Java, Go
+Frontend: React, Vue.js, Angular, HTML5, CSS3, Sass, Tailwind CSS
+Backend: Node.js, Express, Django, Spring Boot, FastAPI
+Databases: PostgreSQL, MongoDB, Redis, MySQL
+Cloud & DevOps: AWS, Docker, Kubernetes, CI/CD, Terraform
+Tools: Git, Jira, Confluence, Figma, VS Code
+
+PROFESSIONAL EXPERIENCE
+
+Senior Software Engineer | TechCorp Inc. | 2021 - Present
+• Led development of microservices architecture serving 1M+ daily users
+• Mentored 3 junior developers and improved team productivity by 40%
+• Implemented automated testing pipeline reducing bug reports by 60%
+• Collaborated with product managers to define technical requirements
+• Technologies: React, Node.js, AWS, PostgreSQL, Docker
+
+Software Engineer | StartupXYZ | 2019 - 2021
+• Developed responsive web applications using React and Node.js
+• Integrated third-party APIs and payment systems
+• Participated in code reviews and agile development processes
+• Reduced application load time by 50% through optimization
+• Technologies: JavaScript, React, Express, MongoDB
+
+Junior Developer | WebSolutions Ltd | 2018 - 2019
+• Built and maintained client websites and web applications
+• Collaborated with design team to implement responsive layouts
+• Wrote clean, maintainable code following best practices
+• Technologies: HTML, CSS, JavaScript, PHP, MySQL
+
+EDUCATION
+Bachelor of Science in Computer Science
+University of California, Berkeley | 2014 - 2018
+GPA: 3.7/4.0
+
+CERTIFICATIONS
+• AWS Certified Solutions Architect - Associate
+• Google Cloud Professional Developer
+• Certified ScrumMaster (CSM)
+
+PROJECTS
+E-commerce Platform
+• Built full-stack e-commerce solution with React frontend and Node.js backend
+• Implemented payment processing, inventory management, and admin dashboard
+• Deployed on AWS with auto-scaling and monitoring
+
+Task Management App
+• Developed collaborative project management tool using Vue.js and Express
+• Features include real-time updates, file sharing, and team collaboration
+• Integrated with Slack and email notifications
+
+ACHIEVEMENTS
+• Led team that won "Best Innovation" award at TechCorp annual conference
+• Contributed to open-source projects with 500+ GitHub stars
+• Speaker at local JavaScript meetup on "Modern React Patterns"
+• Published technical articles on Medium with 10K+ views
+
+LANGUAGES
+• English (Native)
+• Spanish (Conversational)
+
+REFERENCES
+Available upon request

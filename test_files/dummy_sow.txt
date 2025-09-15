@@ -1,0 +1,139 @@
+STATEMENT OF WORK (SOW)
+Senior Full-Stack Developer Position
+
+PROJECT OVERVIEW
+We are seeking a Senior Full-Stack Developer to join our dynamic engineering team and lead the development of our next-generation customer portal platform. This role requires a combination of technical expertise, leadership skills, and business acumen to deliver high-quality software solutions.
+
+POSITION DETAILS
+Job Title: Senior Full-Stack Developer
+Department: Engineering
+Reports To: Engineering Manager
+Location: San Francisco, CA (Hybrid - 3 days in office)
+Employment Type: Full-time
+Start Date: Immediate
+
+JOB RESPONSIBILITIES
+
+Technical Leadership:
+• Lead the design and implementation of scalable web applications
+• Architect microservices and cloud-native solutions
+• Mentor junior developers and conduct code reviews
+• Drive technical decision-making and best practices adoption
+• Collaborate with cross-functional teams including Product, Design, and QA
+
+Development:
+• Build responsive frontend applications using modern JavaScript frameworks
+• Develop robust backend services and APIs
+• Implement automated testing and CI/CD pipelines
+• Optimize application performance and scalability
+• Integrate third-party services and APIs
+
+Collaboration:
+• Work closely with product managers to define technical requirements
+• Participate in agile development processes and sprint planning
+• Communicate technical concepts to non-technical stakeholders
+• Contribute to technical documentation and knowledge sharing
+
+REQUIRED QUALIFICATIONS
+
+Technical Skills:
+• 5+ years of professional software development experience
+• Proficiency in JavaScript/TypeScript, React, Node.js
+• Experience with cloud platforms (AWS, Azure, or GCP)
+• Strong understanding of databases (SQL and NoSQL)
+• Experience with containerization (Docker) and orchestration
+• Knowledge of CI/CD practices and tools
+• Familiarity with agile development methodologies
+
+Soft Skills:
+• Excellent communication and collaboration skills
+• Strong problem-solving and analytical abilities
+• Leadership experience with mentoring capabilities
+• Adaptability and continuous learning mindset
+• Attention to detail and commitment to quality
+
+PREFERRED QUALIFICATIONS
+• Experience with microservices architecture
+• Knowledge of DevOps practices and tools
+• Previous experience in e-commerce or SaaS platforms
+• Familiarity with data analytics and business intelligence
+• Open-source contributions or technical writing experience
+• Relevant certifications (AWS, Google Cloud, etc.)
+
+PROJECT SCOPE
+
+Phase 1 (Months 1-3):
+• Onboarding and team integration
+• Technical architecture review and recommendations
+• Begin development of core customer portal features
+• Establish development workflows and best practices
+
+Phase 2 (Months 4-8):
+• Lead development of major platform features
+• Implement automated testing and deployment pipelines
+• Mentor junior team members
+• Optimize existing systems for performance
+
+Phase 3 (Months 9-12):
+• Deliver advanced features and integrations
+• Conduct technical reviews and architecture improvements
+• Contribute to strategic technical planning
+• Knowledge transfer and documentation
+
+SUCCESS METRICS
+• Successful delivery of customer portal MVP within 6 months
+• Improved team productivity and code quality metrics
+• Positive feedback from team members and stakeholders
+• Reduced time-to-market for new features
+• High-quality, maintainable code with comprehensive test coverage
+
+COMPENSATION & BENEFITS
+• Competitive salary range: $130,000 - $160,000
+• Equity participation
+• Comprehensive health, dental, and vision insurance
+• 401(k) with company matching
+• Flexible PTO and work arrangements
+• Professional development budget
+• Latest hardware and software tools
+
+EVALUATION CRITERIA
+Technical Assessment (40%):
+• Code quality and architecture design
+• Problem-solving approach and technical depth
+• Knowledge of modern development practices
+• Experience with relevant technologies
+
+Leadership & Collaboration (30%):
+• Mentoring and team development abilities
+• Communication skills and stakeholder management
+• Agile methodology understanding
+• Cross-functional collaboration experience
+
+Cultural Fit (20%):
+• Alignment with company values
+• Adaptability and learning agility
+• Innovation mindset and continuous improvement
+• Work ethic and commitment to quality
+
+Growth Potential (10%):
+• Career aspirations and development goals
+• Technical curiosity and learning motivation
+• Leadership potential and strategic thinking
+• Long-term commitment to the role
+
+INTERVIEW PROCESS
+1. Initial phone screening (30 minutes)
+2. Technical coding assessment (60 minutes)
+3. System design interview (45 minutes)
+4. Behavioral interview with engineering manager (45 minutes)
+5. Final panel interview with team leads (60 minutes)
+
+EXPECTED OUTCOMES
+The successful candidate will:
+• Become a key technical leader within the engineering team
+• Drive innovation and best practices adoption
+• Deliver high-impact features that enhance user experience
+• Contribute to a positive, collaborative team culture
+• Play a crucial role in the company's technical growth and success
+
+This position offers an excellent opportunity for career advancement, technical growth, and meaningful impact in a fast-growing technology company.

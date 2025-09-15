@@ -1,0 +1,41 @@
+# OpenAI Codex MCP Configuration
+# This file configures Model Context Protocol servers for OpenAI Codex
+
+[mcp]
+# Context7 - Documentation and library reference service
+[[mcp.servers]]
+name = "context7"
+type = "http"
+url = "https://mcp.context7.com/mcp"
+headers = { CONTEXT7_API_KEY = "ctx7sk-cb174331-06c2-4e54-84b4-36d2399799f2" }
+
+# Playwright - Browser automation and web scraping
+[[mcp.servers]]
+name = "playwright"
+type = "command"
+command = "npx"
+args = ["@playwright/mcp@latest"]
+
+# Firecrawl MCP - Web scraping and crawling service
+[[mcp.servers]]
+name = "firecrawl-mcp"
+type = "command"
+command = "npx"
+args = ["-y", "firecrawl-mcp"]
+env = { FIRECRAWL_API_KEY = "fc-8efcedb358b54dea90990b861123e9b4" }
+
+# Image Downloader - Custom image downloading functionality
+[[mcp.servers]]
+name = "image-downloader"
+type = "command"
+command = "node"
+args = ["/Users/anuprerna/Downloads/handicraft/mcp-image-downloader/build/index.js"]
+
+# Global MCP settings
+[mcp.settings]
+# Timeout for MCP server connections (in seconds)
+timeout = 30
+# Maximum number of concurrent MCP connections
+max_connections = 10
+# Enable debug logging for MCP operations
+debug = false

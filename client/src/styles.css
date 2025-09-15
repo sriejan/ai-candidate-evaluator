@@ -1,0 +1,25 @@
+:root {
+  --card-border: #1e2230;
+}
+
+body {
+  background: radial-gradient(1200px 600px at -10% -10%, #1b2030 0, #0e0f14 60%);
+}
+
+.elevated-card {
+  background: linear-gradient(180deg,#121521,#0e111a);
+  border: 1px solid var(--card-border);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.35), inset 0 1px 0 rgba(255,255,255,0.03);
+}
+
+.prose {
+  --fg: #d7dbe4;
+  --muted: #a7aebb;
+}
+.prose p, .prose li { color: var(--fg); }
+.prose h1,.prose h2,.prose h3 { color: #eef2f8; margin-top: 0.6rem; }
+.prose ul { padding-left: 1.1rem; }
+.prose li { margin: 0.25rem 0; }
+.prose::-webkit-scrollbar { width: 10px; }
+.prose::-webkit-scrollbar-thumb { background: #202536; border-radius: 8px; }
+.prose::-webkit-scrollbar-track { background: transparent; }
